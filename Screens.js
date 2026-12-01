@@ -36,7 +36,6 @@ export function ListScreen({ navigation }) {
 
   useEffect(() => navigation.addListener('focus', load), [navigation]);
 
-  // ANIMATION: theme button pops when pressed
   const onToggle = () => {
     Animated.sequence([
       Animated.timing(scale, { toValue: 1.4, duration: 150, useNativeDriver: true }),
@@ -117,7 +116,6 @@ export function DetailScreen({ route, navigation }) {
     navigation.goBack();
   };
 
-  // Alert.alert does nothing on web, so use window.confirm there
   const remove = () => {
     if (Platform.OS === 'web') {
       if (window.confirm('Delete this ad?')) doDelete();
