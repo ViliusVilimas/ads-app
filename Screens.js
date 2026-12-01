@@ -18,7 +18,7 @@ const inputStyle = (c) => ({
   borderWidth: 1, borderColor: c.accent, color: c.fg, padding: 8, marginBottom: 8,
 });
 
-/* ---------------- LIST SCREEN ---------------- */
+/* ---------------- LIST SCREEN ---------------- npx expo start*/
 export function ListScreen({ navigation }) {
   const { c, user, toggle, dark } = useContext(AppContext);
   const [ads, setAds] = useState([]);
